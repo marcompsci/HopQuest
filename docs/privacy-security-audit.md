@@ -1,6 +1,8 @@
 # HopQuest: privacy and security audit
 
-_Updated November 12, 2026 · version 2.0 (build 3) · covers the app and the HopQuest widget extension_
+_Updated December 19, 2026 · version 1.0, code v9.64 · covers the app and the HopQuest widget extension_
+
+**December 19 re-check:** everything added since November 12 (v9.13–v9.64: new learning places, Mystery Mix, Tricky Mix, the Slower voice setting, badge groups, the menu fix) stores only on the device, in the same `UserDefaults` profile. No new network calls, data types, permissions, SDKs or required-reason APIs; both privacy manifests are unchanged and still match the code (release gate). The App Store privacy label stays **Data Not Collected**.
 
 ## Data inventory
 

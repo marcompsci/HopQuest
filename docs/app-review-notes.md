@@ -1,6 +1,6 @@
 # HopQuest 2.0: App Review notes
 
-Paste the **Notes for Review** section into App Store Connect (version 2.0 → App Review Information → Notes). Use the TestFlight section for **Test Information → Beta App Review**.
+Paste the **Notes for Review** section into App Store Connect (version 1.0 → App Review Information → Notes). Use the TestFlight section for **Test Information → Beta App Review**.
 
 ## Notes for Review (App Store)
 
